@@ -95,7 +95,7 @@ const BoxLetter = ({ letter, position }) => {
         [0, 0, 1, 0, 0],
       ],
     }
-    return shapes[letter] || shapes["N"] // Default to 'N' if letter is not found
+    return shapes[letter] || shapes["X"] // Default to 'N' if letter is not found
   }
 
   const letterShape = getLetterShape(letter)
